@@ -1,0 +1,18 @@
+{
+  "order_id": "ORD-2025-001",
+  "pickup_location": {
+    "city": "Dallas",
+    "state": "TX",
+    "zipcode": "75201"
+  },
+  "delivery_location": {
+    "city": "Houston",
+    "state": "TX",
+    "zipcode": "77002"
+  },
+  "weight_lbs": 3500,
+  "equipment_required": "Dry Van",
+  "commodity": "General Freight",
+  "ready_date": "2025-10-15",
+  "delivery_deadline": "2025-10-17"
+}
