@@ -1,0 +1,71 @@
+#,User Prompt,Difficulty Level,Primary Field Tested
+1,Generate 5 shipments from Atlanta to Miami. All shipments should weigh exactly 4500 pounds.,Easy,totalWeightLbs - exact value
+2,Create 8 shipments from Chicago to Detroit. Each shipment between 3000 and 5000 pounds.,Easy,totalWeightLbs - range
+3,Generate 6 shipments from Los Angeles to Phoenix. Total weight across all shipments should be 30000 pounds.,Easy,totalWeightLbs - aggregate
+4,Create 10 shipments from Dallas to Houston. Mean weight 4000 pounds.,Easy,totalWeightLbs - mean
+5,Generate 7 shipments from Seattle to Portland. Each shipment 2500 to 3000 cubic feet.,Easy,totalVolumeCuFt - range
+6,Create 5 shipments from Boston to New York. Total volume should be 15000 cubic feet across all shipments.,Easy,totalVolumeCuFt - aggregate
+7,Generate 8 shipments from Denver to Salt Lake City. Average volume 2800 cubic feet per shipment.,Easy,totalVolumeCuFt - mean
+8,Create 6 shipments from Miami to Orlando. Each shipment exactly 3200 cubic feet.,Easy,totalVolumeCuFt - exact value
+9,Generate 10 shipments from Phoenix to Las Vegas. Each shipment 20-24 pallets.,Easy,totalPalletCount - range
+10,Create 8 shipments from Philadelphia to Baltimore. Total pallets across all shipments should be 200.,Easy,totalPalletCount - aggregate
+11,Generate 7 shipments from San Francisco to Sacramento. Each shipment exactly 26 pallets.,Easy,totalPalletCount - exact value
+12,Create 9 shipments from Houston to Dallas. Average 22 pallets per shipment.,Easy,totalPalletCount - mean
+13,Generate 6 shipments from Atlanta to Nashville. Each shipment 1200-1500 cases.,Easy,totalCaseCount - range
+14,Create 10 shipments from Chicago to Milwaukee. Total cases across all shipments should be 8000.,Easy,totalCaseCount - aggregate
+15,Generate 8 shipments from Los Angeles to San Diego. Each shipment exactly 1560 cases.,Easy,totalCaseCount - exact value
+16,Create 7 shipments from New York to Boston. Average 1400 cases per shipment.,Easy,totalCaseCount - mean
+17,Generate 5 shipments from Dallas to Austin. All going to zip code 78701.,Easy,shipToLocationAddress.zipCode - specific
+18,Create 8 shipments from Seattle to destinations in Oregon. 4 to Portland zip 97201 and 4 to Eugene zip 97401.,Easy,shipToLocationAddress.zipCode - multiple
+19,Generate 6 shipments from Miami to destinations in Tampa zip codes 33601 33602 and 33603.,Easy,shipToLocationAddress.zipCode - range
+20,Create 10 shipments from Chicago to destinations in Illinois. To cities: Springfield Peoria Rockford Champaign.,Easy,shipToLocationAddress.city - multiple cities
+21,Generate 7 shipments from Los Angeles to destinations in California: San Francisco Sacramento San Jose Fresno.,Easy,shipToLocationAddress.city - state cities
+22,Create 5 shipments from Atlanta to Charlotte North Carolina.,Easy,shipToLocationAddress.state - explicit state
+23,Generate 8 shipments from Texas to destinations in Louisiana Mississippi and Alabama.,Easy,shipToLocationAddress.state - multiple states
+24,Create 6 shipments from New York to destinations with country code US.,Easy,shipToLocationAddress.countryCode - explicit
+25,Generate 10 shipments from Detroit carrying automotive parts. Use commodity code for auto parts.,Easy,commodityCode - specific commodity
+26,Create 8 shipments from California carrying fresh produce. Commodity should be perishable food.,Easy,commodityCode - category reference
+27,Generate 7 shipments from Houston carrying chemicals. Appropriate commodity codes for industrial chemicals.,Easy,commodityCode - industry specific
+28,Create 6 shipments from Chicago carrying electronics. High-value electronic goods commodity codes.,Easy,commodityCode - value category
+29,Generate 5 shipments from Atlanta carrying general retail merchandise.,Easy,commodityCode - general category
+30,Create 8 shipments from Los Angeles requiring 53-foot dry van trailers.,Easy,equipmentTypeCode - specific type
+31,Generate 10 shipments from Miami requiring refrigerated trucks.,Easy,equipmentTypeCode - temperature equipment
+32,Create 7 shipments from Seattle requiring flatbed trailers.,Easy,equipmentTypeCode - open deck
+33,Generate 6 shipments from Chicago requiring temperature-controlled equipment for frozen goods.,Easy,equipmentTypeCode - temp range specific
+34,Create 9 shipments from Dallas requiring standard dry van equipment.,Easy,equipmentTypeCode - standard
+35,Generate 5 shipments from Atlanta. All must be picked up on February 20th 2026.,Easy,pickupFromDateTime / pickupToDateTime - specific date
+36,Create 8 shipments from Chicago. Pickup window 6 AM to 2 PM on February 15th 2026.,Easy,pickupFromDateTime / pickupToDateTime - time window
+37,Generate 6 shipments from Los Angeles. Pickup dates between February 18-22 2026.,Easy,pickupFromDateTime / pickupToDateTime - date range
+38,Create 10 shipments from Dallas. All pickup ready February 25th 2026 at 8 AM.,Easy,pickupFromDateTime - specific datetime
+39,Generate 7 shipments from Seattle. Pickup window closes at 6 PM on February 28th 2026.,Easy,pickupToDateTime - end time
+40,Create 5 shipments from Boston. All must deliver by February 22nd 2026.,Easy,deliveryFromDateTime / deliveryToDateTime - delivery date
+41,Generate 8 shipments from Miami. Delivery window 8 AM to 12 PM on February 24th 2026.,Easy,deliveryFromDateTime / deliveryToDateTime - delivery window
+42,Create 6 shipments from Phoenix. Delivery appointments between February 26-28 2026.,Easy,deliveryFromDateTime / deliveryToDateTime - date range
+43,Generate 10 shipments from New York. Delivery required by March 1st 2026 at 5 PM.,Easy,deliveryToDateTime - specific deadline
+44,Create 7 shipments from Houston. Delivery window opens March 2nd 2026 at 7 AM.,Easy,deliveryFromDateTime - start time
+45,Generate 12 shipments from Atlanta to Miami. Weight 4000-5000 lbs and volume 2800-3200 cubic feet per shipment.,Medium,Weight + Volume combination
+46,Create 15 shipments from Chicago to Detroit. Each 22-26 pallets with 1320-1560 cases.,Medium,Pallets + Cases combination
+47,Generate 10 shipments from Los Angeles to Phoenix. Weight 5000 lbs volume 3000 cuft 24 pallets 1440 cases all consistent.,Medium,All quantity fields consistent
+48,Create 18 shipments from Dallas to Houston. Weight mean 6000 lbs std dev 800 lbs. Volume mean 3500 cuft std dev 400 cuft.,Medium,Statistical distribution multiple fields
+49,Generate 14 shipments from Seattle to Portland. Pickup February 20th 2026 6-10 AM. Delivery February 21st 2026 2-6 PM.,Medium,Pickup + Delivery windows
+50,Create 20 shipments from Boston to New York. To zip codes 10001 10002 10003. Weight 3000-5000 lbs. Deliver February 25-27 2026.,Medium,Destination + Weight + Delivery dates
+51,Generate 16 shipments from Miami carrying refrigerated food. 34-38F temperature. Weight 4000-6000 lbs 20-24 pallets. Deliver within 48 hours.,Medium,Commodity + Equipment + Multiple fields + Time constraint
+52,Create 22 shipments from multiple Texas cities to California. Total aggregate weight 132000 lbs. Total volume 77000 cuft. Pickup March 1-7 2026.,Medium,Multiple origins + Aggregate constraints + Date range
+53,Generate 25 shipments from Chicago to Midwest destinations. 60% dry van 40% refrigerated. Dry van 5000-7000 lbs 22-28 pallets. Reefer 6000-8000 lbs 24-30 pallets.,Medium,Equipment mix with type-specific constraints
+54,Create 20 shipments from Los Angeles to Texas destinations. Destinations split: 40% Houston 30% Dallas 30% San Antonio. Mean weight 5500 lbs.,Medium,Percentage distribution + Statistical constraint
+55,Generate 18 shipments from Atlanta to Florida. To Miami Orlando Tampa. Each destination gets 6 shipments. Delivery appointments 9-11 AM 1-3 PM 4-6 PM.,Medium,Equal distribution + Multiple delivery windows
+56,Create 15 shipments from New York to Pennsylvania. Half to Philadelphia half to Pittsburgh. Total weight 90000 lbs divided equally.,Medium,Split distribution + Aggregate division
+57,Generate 24 shipments from Seattle to California destinations within 800 miles. Weight 4000-6000 lbs. Deliver within 72 hours of pickup.,Medium,Distance constraint + Weight + Time constraint
+58,Create 28 shipments from Houston to Oklahoma Louisiana Arkansas. 10 flatbed 18 dry van. Flatbed 8000-12000 lbs. Dry van 4000-6000 lbs 20-26 pallets.,Medium,Equipment split with type-specific constraints
+59,Generate 12 shipments from Atlanta to Miami. Each shipment must have a 2-hour delivery window. None of the delivery windows can overlap with each other. All deliveries must happen between March 1st and March 5th 2026. Delivery windows can only start at these times: 6 AM 9 AM 12 PM 3 PM or 6 PM. Each shipment 4000-5000 pounds.,Hard,Non-overlapping time window constraint satisfaction
+60,Create 15 shipments from Chicago to various destinations in Ohio. Total aggregate weight must be exactly 90000 pounds. Each shipment weight must be divisible by 500. The mean weight should be 6000 pounds with standard deviation of 1200 pounds. No two shipments can have the exact same weight.,Hard,Weight distribution with modulo and uniqueness constraints
+61,Generate 20 shipments from Texas to California. The ratio of total pallets to total cases must be exactly 1:60. The ratio of total weight to total volume must be 1.8 pounds per cubic foot. Average pallets per shipment should be 24. Weight range 5000-8000 pounds per shipment.,Hard,Circular dependency with multiple ratio constraints
+62,Create 18 shipments from Los Angeles to Phoenix over 6 days March 1-6 2026. Exactly 3 shipments per day. No two consecutive days can have shipments going to the same zip code. Use zip codes: 85001 85002 85003 85004 85005 85006. Each zip must receive exactly 3 shipments total across the 6 days. Weights 4000-6000 pounds.,Hard,Sequential exclusion pattern constraint
+63,Generate 25 shipments from Dallas to Houston. I have exactly 5 trucks available with these capacities: Truck A 48000 lbs Truck B 45000 lbs Truck C 45000 lbs Truck D 42000 lbs Truck E 40000 lbs. Total load is 220000 pounds across all 25 shipments. Each truck must carry between 4-6 shipments. Assign shipments such that no truck exceeds its capacity and all weight is allocated. Weights should vary between 6000-12000 pounds.,Hard,Bin packing with capacity and count constraints
+64,Create 16 shipments from Miami to Atlanta. Products have 4 different temperature requirements: Frozen 0F needs 4 shipments Cold 35F needs 5 shipments Cool 55F needs 4 shipments Ambient 70F needs 3 shipments. I have 4 multi-zone reefer trucks available. Each truck can maintain 2 temperature zones simultaneously but not 3. Assign shipments to trucks such that no truck needs more than 2 temperature zones. Each truck should carry 4 shipments. Weights 4000-6000 pounds each.,Hard,Temperature zone assignment with multi-zone constraint
+65,Generate 20 shipments to 8 different warehouses in Illinois labeled A B C D E F G H. Some warehouse pairs cannot receive deliveries on the same day due to shared receiving staff: A-B C-D E-F G-H A-E B-F C-G D-H. All deliveries between March 1-5 2026. Each warehouse must receive at least 2 shipments. Weights 3000-5000 pounds.,Hard,Graph coloring scheduling constraint
+66,Create 30 shipments from Los Angeles to Las Vegas over 10 consecutive days March 1-10 2026. For any consecutive 3-day period the total weight delivered must be between 35000 and 40000 pounds. Individual shipment weights 3000-5000 pounds. This means Day 1-3 Day 2-4 Day 3-5 etc must all satisfy the range.,Hard,Sliding window aggregate constraint
+67,Generate 24 shipments from Chicago to Detroit. Shipments must be grouped into 6 groups of 4 shipments each. Within each group: total weight must be between 22000-26000 pounds all 4 shipments must have same equipment type all 4 must deliver on same day. Groups can deliver on different days between March 1-8 2026. Weight per shipment 5000-7000 pounds.,Hard,Grouping constraint with intra-group uniformity
+68,Create 18 shipments from Atlanta to Charlotte. Generate weights such that when sorted in ascending order the differences between consecutive weights form an arithmetic sequence. For example if sorted weights are W1 W2 W3... then W2-W1 W3-W2 W4-W3 etc must have constant difference. Total weight 108000 pounds. Range 4000-8000 pounds per shipment.,Very Hard,Arithmetic progression constraint on sorted differences
+69,Generate 15 shipments from Seattle to Portland. Pallet counts must be: 8 13 21 34 55 for first 5 shipments then repeat pattern twice more for remaining 10 shipments. Total cases must be exactly 18000. Cases per pallet must be inversely proportional to pallet count meaning shipments with more pallets have fewer cases per pallet. Weight proportional to total cases. Range 4000-7000 pounds.,Very Hard,Fibonacci pattern with inverse proportionality constraint
+70,Create 28 shipments from Houston to various Texas cities over 7 days March 1-7 2026. Exactly 4 shipments per day. Daily total weight must form strictly increasing sequence meaning Day 1 total less than Day 2 total less than Day 3 total etc. Each day must have exactly one shipment from each weight category: Light 2000-3000 lbs Medium 4000-5000 lbs Heavy 6000-7000 lbs Super 8000-9000 lbs. All 7 days must satisfy the increasing total constraint.,Very Hard,Strictly increasing daily totals with categorical distribution

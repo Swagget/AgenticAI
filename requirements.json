@@ -1,0 +1,36 @@
+{
+  "num_shipments": 5,
+  "pickup_location": {
+    "city": ["Atlanta", "San Francisco", "Chicago"],
+    "state": ["Illinois","California", "Georgia"],
+    "allowed_zips": ["36601", "33201", "30301"]
+  },
+  "delivery_location": {
+    "city": ["Atlanta", "San Francisco", "Chicago"],
+    "state": ["Illinois","California", "Georgia"],
+    "allowed_zips": ["33101", "33102"]
+  },
+  "equipment_required": ["Dry Van"],
+  "commodity": ["General Freight"],
+  "dates": {
+    "start_ready_date": "2026-02-20",
+    "start_delivery_deadline": "2026-02-22",
+    "end_ready_date": "2026-02-20",
+    "end_delivery_deadline": "2026-02-22"
+  },
+  "constraints": {
+    "weight_lbs": {
+      "mode": "exact",
+      "val": 4500
+    },
+    "volume_cuft": {
+      "mode": "range",
+      "min": 2000,
+      "max": 3000
+    },
+    "pallet_count": {
+      "mode": "mean",
+      "val": 20
+    }
+  }
+}
